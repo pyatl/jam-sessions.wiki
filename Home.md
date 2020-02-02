@@ -25,4 +25,4 @@ The Jam Session takes place every first Thursday of the month, from 7 PM to 9 PM
 
 Our hosts are Manuel's Tavern, east of Midtown Atlanta. There is parking for the restaurant, or you can come using MARTA bus lines 102 or 816. Lines 2 and 6 also run two blocks away.
 
-The location and times may change, so always check the Meetup event for information! We also usually skip the January meeting since most people are on Holiday at that time of year.
+The location and times may change, so always check the Meetup event for information! We occasionally skip a session when it coincides with a holiday, in which case we will cancel the event on Meetup.
