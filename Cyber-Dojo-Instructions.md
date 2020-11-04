@@ -16,15 +16,13 @@ First, join the online Cyber-Dojo session:
 On the Cyber-Dojo interface, you will see:
 
 * The editor (middle / bottom-right), which occupies most of the page and is where you will be coding.
-* The list of files on the left, click on a file to access it:
-  * `my_code.py` is where you should write your code.
-  * `test_my_code.py` is where you should write tests for your code.
+* The list of files on the left, click on a file to access it.
 * Your test run history (top bar of the page), which will be empty to start with. Tests are color-coded as:
   * green: all tests passed
   * red: at least one test failed
   * yellow: there was an unexpected error while running the tests
 
-**To try your code, click the "Test" button in the top-left.** This will run `test_my_code.py`, which should, in turn, run the code in `my_code.py`.
+**To try your code, click the "Test" button in the top-left.** This will run the code in the `test_` files, which should in turn run the code you wrote to verify that it works.
 
 ## What's with the tests thing?
 
